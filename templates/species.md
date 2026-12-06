@@ -8,6 +8,7 @@ infobox:
   english_name:
   japanese_name:
   max_length_cm:     # 숫자만 (예: 300)
+  length_type:       # 가랑이 길이 또는 전체 길이
   max_weight_kg:     # 숫자만 (예: 450)
   range:             # 예: 북태평양 온대 해역
   iucn:              # 예: 준위협(NT), 2021년 평가

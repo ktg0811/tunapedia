@@ -15,7 +15,7 @@
             ("학명", page.meta.scientific_name, true),
             ("영어 이름", ib.english_name, false),
             ("일본어 이름", ib.japanese_name, false),
-            ("최대 몸길이", (ib.max_length_cm ~ " cm") if ib.max_length_cm else "", false),
+            ("최대 몸길이", (ib.max_length_cm ~ " cm" ~ ((" (" ~ ib.length_type ~ ")") if ib.length_type else "")) if ib.max_length_cm else "", false),
             ("최대 몸무게", (ib.max_weight_kg ~ " kg") if ib.max_weight_kg else "", false),
             ("분포 해역", ib.range, false),
             ("IUCN 적색목록", ib.iucn, false),
