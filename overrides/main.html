@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{#- 어종 문서의 front matter에 infobox가 있으면 본문 오른쪽 위에 정보 상자를 그립니다. -#}
+{% block content %}
+  {% set ib = page.meta.infobox %}
+  {% if ib %}
+    <aside class="infobox" aria-label="{{ page.title }} 정보">
+      <div class="infobox__title">{{ ib.korean_name or page.title }}</div>
+      {% if page.meta.image %}
+        <img class="infobox__image" src="{{ page.meta.image | url }}" alt="{{ page.title }}">
+      {% endif %}
+      <table>
+        <tbody>
+          {% set rows = [
+            ("학명", page.meta.scientific_name, true),
+            ("영어 이름", ib.english_name, false),
+            ("일본어 이름", ib.japanese_name, false),
+            ("최대 몸길이", (ib.max_length_cm ~ " cm") if ib.max_length_cm else "", false),
+            ("최대 몸무게", (ib.max_weight_kg ~ " kg") if ib.max_weight_kg else "", false),
+            ("분포 해역", ib.range, false),
+            ("IUCN 적색목록", ib.iucn, false),
+          ] %}
+          {% for label, value, italic in rows %}
+            <tr>
+              <th scope="row">{{ label }}</th>
+              <td>
+                {%- if value -%}
+                  {%- if italic -%}<em>{{ value }}</em>{%- else -%}{{ value }}{%- endif -%}
+                {%- else -%}
+                  <span class="infobox__todo">작성 예정</span>
+                {%- endif -%}
+              </td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </aside>
+  {% endif %}
+  {{ super() }}
+  {% if page.meta.updated %}
+    <p class="page-updated">마지막 수정: {{ page.meta.updated }}</p>
+  {% endif %}
+{% endblock %}

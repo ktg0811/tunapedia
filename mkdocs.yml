@@ -1,0 +1,90 @@
+site_name: 튜나피디아
+site_description: 참치에 관한 모든 정보를 출처와 함께 모으는 한국어 위키
+site_url: https://ktg0811.github.io/tunapedia/
+
+theme:
+  name: material
+  language: ko
+  custom_dir: overrides
+  font:
+    text: Noto Sans KR
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: 어두운 화면으로 바꾸기
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: 밝은 화면으로 바꾸기
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.tooltips
+  icon:
+    logo: material/fish
+
+plugins:
+  - search:
+      lang:
+        - ko
+        - en
+      # 한국어는 조사가 붙어 단어가 길어지므로 공백·문장부호와 함께 가운뎃점도 구분자로 씁니다.
+      separator: '[\s\-·,.:;!?()\[\]「」『』/]+'
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - footnotes
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - 대문: index.md
+  - 어종:
+      - species/index.md
+      - 태평양참다랑어: species/pacific-bluefin.md
+      - 대서양참다랑어: species/atlantic-bluefin.md
+      - 남방참다랑어: species/southern-bluefin.md
+      - 황다랑어: species/yellowfin.md
+      - 눈다랑어: species/bigeye.md
+      - 날개다랑어: species/albacore.md
+      - 가다랑어: species/skipjack.md
+  - 생태:
+      - ecology/index.md
+      - 참치의 몸 구조와 온혈성: ecology/body-and-endothermy.md
+      - 회유와 산란: ecology/migration-and-spawning.md
+  - 어업과 양식:
+      - fishing/index.md
+      - 원양 선망 어업: fishing/purse-seine.md
+      - 참다랑어 양식: fishing/bluefin-farming.md
+  - 자원 보호:
+      - conservation/index.md
+      - 지역수산관리기구와 어획 한도: conservation/rfmo-and-quotas.md
+  - 유통과 가격:
+      - market/index.md
+  - 부위와 요리:
+      - food/index.md
+      - 참치 부위: food/cuts.md
+      - 참치 통조림: food/canned-tuna.md
+  - 역사와 문화:
+      - culture/index.md

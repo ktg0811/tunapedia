@@ -1,0 +1,130 @@
+/* 튜나피디아: 바다 느낌의 남색 */
+:root,
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #0b2e59;
+  --md-primary-fg-color--light: #1d4b85;
+  --md-primary-fg-color--dark: #071d3a;
+  --md-accent-fg-color: #1f7fbf;
+  --md-typeset-a-color: #1d5fa8;
+  --tp-card-bg: #f4f7fb;
+  --tp-border: #d5deea;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #0b2e59;
+  --md-primary-fg-color--light: #1d4b85;
+  --md-primary-fg-color--dark: #071d3a;
+  --md-accent-fg-color: #5fb3ea;
+  --md-typeset-a-color: #7cc0f0;
+  --md-default-bg-color: #0d1724;
+  --tp-card-bg: #132235;
+  --tp-border: #24384f;
+}
+
+.md-typeset {
+  line-height: 1.8;
+  word-break: keep-all;
+}
+
+/* 정보 상자 */
+.infobox {
+  float: right;
+  width: 15rem;
+  margin: 0 0 1rem 1.5rem;
+  border: 1px solid var(--tp-border);
+  border-radius: 0.4rem;
+  background: var(--tp-card-bg);
+  font-size: 0.72rem;
+  overflow: hidden;
+}
+.infobox__title {
+  padding: 0.6rem 0.8rem;
+  background: var(--md-primary-fg-color);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-align: center;
+}
+.infobox__image { display: block; width: 100%; }
+.md-typeset .infobox table:not([class]) {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: inherit;
+  border-collapse: collapse;
+}
+.md-typeset .infobox table:not([class]) th,
+.md-typeset .infobox table:not([class]) td {
+  padding: 0.45rem 0.8rem;
+  border-top: 1px solid var(--tp-border);
+  vertical-align: top;
+  text-align: left;
+}
+.md-typeset .infobox table:not([class]) th { width: 38%; background: none; font-weight: 600; color: var(--md-default-fg-color--light); }
+.infobox__todo { color: var(--md-default-fg-color--lighter); }
+
+@media screen and (max-width: 44.9375em) {
+  .infobox { float: none; width: 100%; margin: 0 0 1rem; }
+}
+
+.page-updated {
+  clear: both;
+  margin-top: 2rem;
+  font-size: 0.7rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* 대문 */
+.hero {
+  padding: 2.4rem 1.6rem;
+  margin-bottom: 1.6rem;
+  border-radius: 0.6rem;
+  background: linear-gradient(160deg, #0b2e59 0%, #134a7c 100%);
+  color: #fff;
+  text-align: center;
+}
+.md-typeset .hero h1 { margin: 0 0 0.4rem; color: #fff; font-weight: 700; }
+.hero p { margin: 0 0 1.2rem; opacity: 0.9; }
+.hero-search {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 28rem;
+  margin: 0 auto;
+  padding: 0.7rem 1rem;
+  border-radius: 2rem;
+  background: #fff;
+  color: #5a6b80;
+  cursor: pointer;
+  text-align: left;
+}
+.hero-search:hover { box-shadow: 0 0 0 3px rgba(95, 179, 234, 0.6); }
+
+.category-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  gap: 0.8rem;
+  margin: 1rem 0 2rem;
+}
+.md-typeset .category-cards a.card {
+  display: block;
+  padding: 1rem;
+  border: 1px solid var(--tp-border);
+  border-radius: 0.5rem;
+  background: var(--tp-card-bg);
+  color: var(--md-default-fg-color);
+  transition: border-color 0.15s, transform 0.15s;
+}
+.md-typeset .category-cards a.card:hover {
+  border-color: var(--md-accent-fg-color);
+  transform: translateY(-2px);
+}
+.card strong { display: block; margin-bottom: 0.25rem; font-size: 0.9rem; color: var(--md-typeset-a-color); }
+.card span { font-size: 0.72rem; color: var(--md-default-fg-color--light); }
+
+/* Material이 표를 감싸는 스크롤 상자를 정보 상자 안에서는 꽉 차게 */
+.md-typeset .infobox .md-typeset__scrollwrap { margin: 0; overflow: visible; }
+.md-typeset .infobox .md-typeset__table { display: block; width: 100%; padding: 0; }
