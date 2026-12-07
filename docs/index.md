@@ -2,6 +2,7 @@
 title: 대문
 hide:
   - toc
+updated: 2026-12-07
 ---
 
 <div class="hero" markdown>
@@ -28,10 +29,18 @@ hide:
 
 ## 참치란
 
-참치는 고등엇과 다랑어족(*Thunnus*) 물고기와 가다랑어 등 가까운 어종을 함께 부르는 이름이에요. 전체 개요는 작성 예정이에요.
+참치는 다랑어속(*Thunnus*) 물고기와 가다랑어처럼 가까운 고등엇과 물고기를 함께 부르는 이름이에요. 이 위키는 상업적으로 많이 잡히는 7종을 먼저 다뤄요. 태평양·대서양·남방참다랑어, 황다랑어, 눈다랑어, 날개다랑어, 가다랑어예요.[^1]
+
+2024년 세계에서 잡힌 참치는 약 580만 t이었고,[^2] 가장 많이 잡히는 참치 자원은 서태평양 가다랑어예요.[^3] 자원 상태는 어종마다 크게 달라요. 2021년 IUCN 평가에서 남방참다랑어는 위기(EN), 눈다랑어는 취약(VU), 태평양참다랑어는 준위협(NT)이었고, 나머지 4종은 최소관심(LC)이었어요.[^1]
 
 ## 처음 읽기 좋은 문서
 
 - [태평양참다랑어](species/pacific-bluefin.md)
 - [황다랑어](species/yellowfin.md)
 - [참치 부위](food/cuts.md)
+
+## 출처
+
+[^1]: IUCN, 「Tuna species recovering despite growing pressures on marine life - IUCN Red List」, 2021, https://iucn.org/news/species/202109/tuna-species-recovering-despite-growing-pressures-marine-life-iucn-red-list, 확인일 2026-12-07.
+[^2]: ISSF, 「Status of the Stocks」, 2026, https://iss-foundation.org/about-tuna/status-of-the-stocks/, 확인일 2026-12-07.
+[^3]: ISSF, 「Regional Fisheries Management Organizations (RFMOs)」, 2026, https://www.iss-foundation.org/tuna-stocks-and-management/fisheries-management/regional-fisheries-management-organizations-rfmos/, 확인일 2026-12-07.
